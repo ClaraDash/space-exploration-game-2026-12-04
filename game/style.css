@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #05070f; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+}
+main { text-align: center; padding: 12px; }
+canvas {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border: 1px solid #2b3f6e;
+  border-radius: 8px;
+  background: #070b1a;
+}
+.hint { color: #8fa3cc; font-size: 13px; margin: 10px 0 0; }
